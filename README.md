@@ -168,7 +168,6 @@ Suitable repository settings:
 - Dependencies: `requirements.txt`
 - Streamlit configuration: `.streamlit/config.toml`
 
-The repository has not been deployed by this work. Deployment should be performed only after the repository is pushed to a supported GitHub repository and a Streamlit Community Cloud app is created.
 
 ### SQLite Limitations in Cloud Hosting
 
@@ -179,7 +178,6 @@ The application stores newly recorded visits in `data/fieldassist.db`. On Stream
 - Local SQLite should not be treated as durable multi-user storage.
 - Before production use, replace SQLite with hosted PostgreSQL or an equivalent durable database.
 
-For a submission demo, local SQLite persistence and automatic repository restart retrieval are sufficient.
 
 ## Known Limitations
 
@@ -220,4 +218,3 @@ For a submission demo, local SQLite persistence and automatic repository restart
 - `DATA_ANALYSIS.md`: source data findings and assumptions.
 - `PRIORITISATION.md`: recommendation weights and thresholds.
 - `DEVELOPMENT_AUDIT.md`: independent audit findings and corrections.
-- `DEMO.md`: five-minute demonstration script.

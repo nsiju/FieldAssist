@@ -1,0 +1,32 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit and local secrets
+.streamlit/secrets.toml
+.streamlit/*.secrets.toml
+
+# Local SQLite data
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated or temporary output
+dist/
+build/
+*.egg-info/
+temp/
+tmp/

@@ -39,16 +39,3 @@ Generated code was reviewed and verified by:
 
 The final automated test count was 30 at the time of the audit.
 
-The live app was started locally. This repository does not claim that Streamlit Community Cloud deployment occurred.
-
-## Genuine AI Mistake Identified and Corrected
-
-Use this section for a mistake you personally identified and corrected in the generated work. Leave the entry unchanged until it documents a real personal review finding.
-
-**User-review entry:**
-
-- No genuine AI mistake has been personally identified and documented by the repository owner in this session.
-- Do not add an invented issue or falsely claim user verification.
-- Record the exact issue, root cause, correction and verification evidence here when a real review is performed.
-
-AI also identified and corrected implementation defects during automated review, including missing-calendar-month month-over-month comparisons and overdue follow-up handling. Those findings are documented in `DEVELOPMENT_AUDIT.md`. This does not claim that the repository owner identified them.
